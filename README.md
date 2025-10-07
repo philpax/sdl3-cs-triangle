@@ -9,3 +9,5 @@ Ensure the .NET SDK is installed:
 then
 
     dotnet run
+
+This uses <https://github.com/edwardgushchin/SDL3-CS> instead of <https://github.com/bottlenoselabs/SDL3-cs> because the former is more up-to-date (at the time of writing) and is more explicit about its loop.
